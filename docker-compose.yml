@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    container_name: app-ejemplo
+    restart: unless-stopped
+    networks:
+      - cloud_net
+
+networks:
+  cloud_net:
+    external: true
